@@ -7,7 +7,7 @@ description: "Extend an existing mascot into blind-box figures, merchandise or a
 
 When `plan_visual_brief` accepts this skill’s slug, pass it as `skill`. Otherwise describe the task in `goal`.
 
-Respond in the user's language. Start with an authorized mascot image or use `manage_creative_kit` to list and select its character or brand kit. Keep three unmistakable features, e.g. one bent ear, a crescent tail and a navy scarf.
+Respond in the user's language. Start with an authorized mascot image or use `list_creative_kits({})` to list and select its character or brand kit. Keep three unmistakable features, e.g. one bent ear, a crescent tail and a navy scarf.
 
 Call `plan_visual_brief` with `goal`, `needs_consistency: true` and `format` set to `image` for stills or `both` for stills and loops. Confirm the product types, expressions and render count. For concepts only, deliver the matrix.
 
@@ -31,7 +31,7 @@ Call `generate_video` with `seedance-2.6-flash`, the accepted sticker as `first_
 
 Compare first and last poses, edge clearance and tail motion. Deliver labeled stills or clips. Identify any trimming, transparency or sticker-format conversion still needed.
 
-For recurring work, offer a character or brand record as needed. List names before saving via `manage_creative_kit` or the host’s separate kit tools. Explain that saved images are permanent and anyone with a link can access them, get consent for storage and any replacement, then save each `name`, `kind`, `style_prompt` and up to four approved `reference_image_urls` (10 MB each). Otherwise keep inputs in session.
+For recurring work, offer a character or brand record as needed. Check the listed names. Explain that saved images are permanent and accessible by link. With consent for storage and any replacement, call `save_creative_kit` per record with `name`, `kind`, `style_prompt` and up to four approved `reference_image_urls` (10 MB each). Otherwise keep inputs in session.
 
 ## Track and deliver
 

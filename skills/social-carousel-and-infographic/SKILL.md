@@ -24,7 +24,7 @@ For one infographic choose a reading path, takeaway, chart and compact source st
 
 ## Design a repeatable page
 
-Start with 3:4 or a supported 4:5. Fix margins, page numbering, hierarchy and a single accent color. Use `manage_creative_kit` to select an existing brand kit if requested. Test the densest body page before the rest.
+Start with 3:4 or a supported 4:5. Fix margins, page numbering, hierarchy and a single accent color. Use `list_creative_kits({})` to select an existing brand kit if requested. Test the densest body page before the rest.
 
 Call `generate_image` per page with `prompt`, `aspect_ratio` and optional `kit_name`. Use `gpt-image-2.6-flare` for detailed layouts, `qwen-image-2.1` for Chinese labels at 3:4, `nano-banana-3` for a recurring figure or `seedream-5.5` for 3:4 illustration.
 
@@ -32,7 +32,7 @@ Check each glyph and chart against the source. When exact text or plot geometry 
 
 Return ordered links, page copy and source notes. Check the sequence at phone size and flag corrections by page.
 
-On hosts with separate kit tools, use the list tool for lookup. If no kit matches, use authorized session references.
+If no kit matches, use authorized session references.
 
 ## Track and deliver
 

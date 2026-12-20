@@ -28,7 +28,7 @@ Example · 水滴从哪里来？ Draw the same cold glass on a dry table in each
 
 ## Draw and letter
 
-Use `manage_creative_kit` to select the recurring character. Carry one `kit_name` or approved `reference_image_urls` into `generate_image`. Repeat line weight, shadow shapes, costume and palette in each `prompt`. Keep panel numbers in production notes.
+Use `list_creative_kits({})` to select the recurring character. Carry one `kit_name` or approved `reference_image_urls` into `generate_image`. Repeat line weight, shadow shapes, costume and palette in each `prompt`. Keep panel numbers in production notes.
 
 Use `muse-image-2` for an original cast, `nano-banana-3` for recurring poses, `seedream-5.5` for painted backgrounds or `gpt-image-2.6-flare` for a lettered page. Test one 3:4 page before continuing.
 
@@ -36,7 +36,7 @@ Trace the eye path panel by panel. Check tails point to the right speaker, bubbl
 
 Return ordered pages, transcript and a continuity note for the next installment.
 
-For recurring work, offer a character record per cast member as needed. List names before saving via `manage_creative_kit` or the host’s separate kit tools. Explain that saved images are permanent and anyone with a link can access them, get consent for storage and any replacement, then save each `name`, `kind`, `style_prompt` and up to four approved `reference_image_urls` (10 MB each). Otherwise keep inputs in session.
+For recurring work, offer a character record per cast member as needed. Check the listed names. Explain that saved images are permanent and accessible by link. With consent for storage and any replacement, call `save_creative_kit` per record with `name`, `kind`, `style_prompt` and up to four approved `reference_image_urls` (10 MB each). Otherwise keep inputs in session.
 
 ## Track and deliver
 

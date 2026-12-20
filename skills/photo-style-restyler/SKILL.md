@@ -28,11 +28,11 @@ Use `generate_image` with the original first in `reference_image_urls`, a compat
 
 Compare landmarks at full size and the silhouette at a glance. If the face drifts, reduce the style change and restart from the source after approval.
 
-For a series use `manage_creative_kit` to select an existing brand look by name or repeat the approved material description. Keep each person's original as their own identity reference.
+For a series use `list_creative_kits({})` to select an existing brand look by name or repeat the approved material description. Keep each person's original as their own identity reference.
 
 Return source-to-result pairs and note which defects remain visible.
 
-On hosts with separate kit tools, use the list tool for lookup. If no kit matches, use authorized session references.
+If no kit matches, use authorized session references.
 
 ## Track and deliver
 

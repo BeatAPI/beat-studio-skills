@@ -41,6 +41,6 @@ Ask for a plan only or confirm the direction and output count before generation.
 
 Read `categories[]` from the [manifest](skills-manifest.json) and join `skills[].category` to each category `slug`. Keep `onboarding` outside the five studios. Resolve a selected slug to `skills/<slug>/SKILL.md`. The manifest provides bilingual titles, a summary, ordered `workflowSteps`, `recommendedModels`, `usesCreativeKit` and the primary deliverable (`mediaType`). Video workflows can also produce stills.
 
-The catalog covers 35 image and 34 video models. Each workflow recommends a subset. Use the connected tool schema for availability. Send `skill` to `plan_visual_brief` only when its enum accepts the slug. Otherwise pass the brief in `goal`. Use the host's `manage_creative_kit` operations or its separate list and save tools on older versions. One generation accepts one `kit_name`.
+The catalog covers 35 image and 34 video models. Each workflow recommends a subset. Use the connected tool schema for availability. Send `skill` to `plan_visual_brief` only when its enum accepts the slug. Otherwise pass the brief in `goal`. Call `list_creative_kits({})` to find existing kits. Use `save_creative_kit` only with consent to create or replace one. One generation accepts one `kit_name`.
 
 [License](LICENSE) · [Upstream acknowledgments](NOTICE.md)

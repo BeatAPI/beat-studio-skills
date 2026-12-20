@@ -25,13 +25,11 @@ Check A before B. Use the accepted face as B's reference and vary only brows, ey
 
 ## Reuse the approved design
 
-Use `manage_creative_kit` to list names before saving. Explain that images become permanent copies accessible by link. Obtain consent for the chosen name and any replacement.
+Use `list_creative_kits({})` to list names before saving. Explain that images become permanent copies accessible by link. Obtain consent for the chosen name and any replacement.
 
-Save with `kind: "character"`, `name`, fixed traits in `style_prompt` and approved sheet URLs in `reference_image_urls` (up to four, 10 MB each). Without storage, keep the description in session.
+Call `save_creative_kit` with `kind: "character"`, `name`, fixed traits in `style_prompt` and approved sheet URLs in `reference_image_urls` (up to four, 10 MB each). Without storage, keep the description in session.
 
 Return a numbered sheet index, links, unresolved views and the saved `kit_name` if confirmed. For a later scene request a single pose so the sheet grid stays out of frame.
-
-If the host exposes separate kit tools, list before saving. Otherwise keep references in session when persistence is unavailable.
 
 ## Track and deliver
 

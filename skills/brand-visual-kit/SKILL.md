@@ -19,7 +19,7 @@ Call `plan_visual_brief` with `goal`, `format: "image"` and `needs_consistency: 
 
 ## Persist and apply
 
-Use `manage_creative_kit` to list names. Explain that saved images are permanent and accessible by link. With consent save a distinct `name`, `kind: "brand"`, the visual rules as `style_prompt` and approved master URLs in `reference_image_urls` (up to four, 10 MB each). Confirm replacements explicitly. Otherwise reuse the master in session.
+Use `list_creative_kits({})` to list names. Explain that saved images are permanent and accessible by link. With consent call `save_creative_kit` with a distinct `name`, `kind: "brand"`, the visual rules as `style_prompt` and approved master URLs in `reference_image_urls` (up to four, 10 MB each). Confirm replacements explicitly. Otherwise reuse the master in session.
 
 Use `nano-banana-3` with `kit_name` or the master reference to make one approved application at a time.
 
@@ -30,8 +30,6 @@ Use `nano-banana-3` with `kit_name` or the master reference to make one approved
 | Web hero | Side crop preserves the mark and leaves space for live type |
 
 Deliver the palette and type rules as text alongside links. Separate raster concepts from vector artwork and call out exact color or lettering that still needs production proofing.
-
-If the host exposes separate kit tools, list before saving. Otherwise keep references in session when persistence is unavailable.
 
 ## Track and deliver
 

@@ -24,22 +24,22 @@ Use the user's language. Skip the menu for a specific brief. Otherwise offer fiv
 | 1 | Character Turnaround & Expression Sheet · 角色三视图与表情设定表 | `character-turnaround-sheet` |
 | 1 | IP Merch & Animated Stickers · IP 潮玩盲盒与动态表情包 | `ip-merch-and-stickers` |
 | 1 | Photo Restyler & Realism Finisher · 照片跨画风转绘与去 AI 味精修 | `photo-style-restyler` |
-| 2 | E-Commerce Hero Poster · 电商海报 | `ecommerce-poster` |
+| 2 | E-Commerce Hero Poster · 单张卖点海报或横幅 | `ecommerce-poster` |
 | 2 | Commercial Product Retouch & Scene Swap · 产品精修与换景 | `product-retouch-studio` |
-| 2 | E-Commerce Photoshoot & Listing Suite · 电商成套棚拍与上架图组 | `ecommerce-listing-suite` |
+| 2 | E-Commerce Photoshoot & Listing Suite · 白底主图与 6–8 张上架图组 | `ecommerce-listing-suite` |
 | 2 | Virtual Try-On & Studio Lookbook · 虚拟模特试穿与影棚打光写真 | `model-tryon-and-lookbook` |
 | 3 | High-CTR Video & Social Cover · 爆款封面 | `viral-cover-design` |
 | 3 | Brand Visual Kit & Mockups · 品牌视觉套件与样机系统 | `brand-visual-kit` |
 | 3 | Social Carousel & Infographic · 社媒轮播图文与高密度信息图 | `social-carousel-and-infographic` |
 | 3 | Reference Poster Remix · 参考海报视觉系统与艺术排版复刻 | `reference-poster-remix` |
-| 4 | Three-Hook Product Video Ads · 产品短视频广告 | `product-video-ads` |
-| 4 | Adapt a Reference Ad · 参考广告拆解与品牌复刻 | `adapt-reference-ad` |
-| 4 | UGC Presenter Video · 真人感 UGC 口播种草广告 | `ugc-presenter-video` |
+| 4 | Three-Hook Product Video Ads · 单图纯产品 3 钩子 | `product-video-ads` |
+| 4 | Adapt a Reference Ad · 拆参考广告复刻 | `adapt-reference-ad` |
+| 4 | UGC Presenter Video · 真人口播种草 | `ugc-presenter-video` |
 | 4 | Animate a Photo & Match Endpoints · 静图活化、首尾帧运镜与广告变体 | `animate-photo-to-video` |
-| 5 | Cinematic 4D Storyboard Director · 四维电影分镜 | `cinematic-4d-storyboard` |
+| 5 | Cinematic 4D Storyboard Director · 单镜四维运镜（≤15 秒） | `cinematic-4d-storyboard` |
 | 5 | AI Anime & Manju Studio · 短漫剧 | `ai-anime-manju` |
 | 5 | Live-Action AI Short Drama · 真人短剧 | `ai-short-drama` |
-| 5 | Multi-Shot Short Film Director · 多镜头电影短片与视觉预演总控 | `multi-shot-short-film` |
+| 5 | Multi-Shot Short Film Director · 4–8 镜连贯短片或预告片 | `multi-shot-short-film` |
 | 5 | Comics, Webtoons & Manga Pages · 知识漫画、条漫与连载漫画页 | `comic-and-manga-pages` |
 
 ## Make the first result

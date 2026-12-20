@@ -1,6 +1,6 @@
 ---
 name: adapt-reference-ad
-description: "Turn supplied ad key frames or a shot description into an original campaign using the user's own product (参考广告拆解与品牌复刻)."
+description: "Break down an existing ad’s timing and rebuild its structure around a new product (拆参考广告复刻)."
 ---
 
 # Adapt a Reference Ad · 参考广告拆解与品牌复刻
@@ -27,7 +27,7 @@ Replace source faces, wording, graphics and music with original material. Preser
 
 ## Produce the new take
 
-Use `manage_creative_kit` to select product and brand records. Use one product `kit_name` and translate brand colors and type rules into the `prompt`. With no kit, use authorized product `reference_image_urls`.
+Use `list_creative_kits({})` to select product and brand records. Use one product `kit_name` and translate brand colors and type rules into the `prompt`. With no kit, use authorized product `reference_image_urls`.
 
 Call `generate_image` with `nano-banana-3` for each new opening or `gpt-image-2.6-flare` for a graphic end card. Keep a later reveal out of the first frame.
 
@@ -35,7 +35,7 @@ Call `generate_video` per approved take with the opening `first_frame_url` alone
 
 Return a source-to-new beat table, clip links and cut notes. Check the first three seconds muted, then confirm product identity, factual support and ending legibility.
 
-For recurring work, offer separate product and brand records as needed. List names before saving via `manage_creative_kit` or the host’s separate kit tools. Explain that saved images are permanent and anyone with a link can access them, get consent for storage and any replacement, then save each `name`, `kind`, `style_prompt` and up to four approved `reference_image_urls` (10 MB each). Otherwise keep inputs in session.
+For recurring work, offer separate product and brand records as needed. Check the listed names. Explain that saved images are permanent and accessible by link. With consent for storage and any replacement, call `save_creative_kit` per record with `name`, `kind`, `style_prompt` and up to four approved `reference_image_urls` (10 MB each). Otherwise keep inputs in session.
 
 ## Track and deliver
 

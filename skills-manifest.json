@@ -65,7 +65,7 @@
         "Separate fixed anatomy and wardrobe from performance.",
         "Align front, profile and back on one baseline. Add an optional three-quarter view.",
         "Use the approved face to draw six expressions at identical scale.",
-        "Check asymmetric marks and save the approved character with consent."
+        "Check asymmetric marks. Look up names with list_creative_kits. With consent, call save_creative_kit for the approved character."
       ]
     },
     {
@@ -123,7 +123,7 @@
         "flux-3.1-image"
       ],
       "usesCreativeKit": true,
-      "summary": "Show one product benefit with placement-specific crops and type zones.",
+      "summary": "Design a single product-benefit poster, store banner or campaign image.",
       "workflowSteps": [
         "Select one visible product benefit and placement.",
         "Reserve a quiet text area and choose live or rendered lettering.",
@@ -163,10 +163,10 @@
         "flux-3.1-image"
       ],
       "usesCreativeKit": true,
-      "summary": "Build a coherent listing gallery from verified product photos and specifications.",
+      "summary": "Plan a 6–8 image listing gallery with a white-background hero, dimensions and A+ content.",
       "workflowSteps": [
         "Inventory the SKU, real angles, contents and supplied measurements.",
-        "Approve a white-background master and product kit.",
+        "Approve the white-background master. Check list_creative_kits and use save_creative_kit with consent for a new product kit.",
         "Render only supported views, evidence panels, lifestyle scenes and detail modules.",
         "Audit labels, units and scale across the gallery."
       ]
@@ -229,7 +229,7 @@
       "workflowSteps": [
         "Define the smallest surface and explore distinct monochrome marks.",
         "Choose color roles, spacing and typography with an approved master.",
-        "Save a brand kit with permission and test it on flat and curved surfaces.",
+        "Check names with list_creative_kits, call save_creative_kit with consent and test the brand on flat and curved surfaces.",
         "Return the visual rules and mockups with production checks."
       ]
     },
@@ -289,7 +289,7 @@
         "nano-banana-3"
       ],
       "usesCreativeKit": true,
-      "summary": "Develop three opening hooks around a single product demonstration.",
+      "summary": "Create three product-only video hooks from one photo with a shared demonstration.",
       "workflowSteps": [
         "Write three distinct openings from one product image.",
         "Align all hooks on the same pose at three seconds.",
@@ -379,7 +379,7 @@
         "nano-banana-3"
       ],
       "usesCreativeKit": true,
-      "summary": "Map a reveal to camera positions, beats, sound and a starting frame.",
+      "summary": "Direct one continuous shot up to 15 seconds with precise Z/Y/X/F camera movement and synchronized sound.",
       "workflowSteps": [
         "Time the reveal and assign a job to each reference.",
         "Specify depth, height, lateral position and focal length for every beat.",

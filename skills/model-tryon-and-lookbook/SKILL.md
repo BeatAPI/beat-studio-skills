@@ -13,7 +13,7 @@ Call `plan_visual_brief` with `format: "image"`, `needs_consistency: true` and t
 
 ## Fit before styling
 
-Use `manage_creative_kit` to select the product and character by name. One render takes one `kit_name`. Pair the character kit with garment URLs in `reference_image_urls` or use ordered model and item images directly.
+Use `list_creative_kits({})` to select the product and character by name. One render takes one `kit_name`. Pair the character kit with garment URLs in `reference_image_urls` or use ordered model and item images directly.
 
 Map shoulder seam, lapel width, button count, motif spacing, hem and fabric weight. For accessories map attachment, gravity and relative scale. Define the market through wardrobe, setting and art direction.
 
@@ -32,7 +32,7 @@ Use `muse-image-2` for an original casting image, `flux-3.1-image` for sculpted 
 
 Return a numbered lookbook with pose and lighting notes. Flag unseen garment surfaces and treat fit as visualization, never a measurement.
 
-For recurring work, offer separate character and product records as needed. List names before saving via `manage_creative_kit` or the host’s separate kit tools. Explain that saved images are permanent and anyone with a link can access them, get consent for storage and any replacement, then save each `name`, `kind`, `style_prompt` and up to four approved `reference_image_urls` (10 MB each). Otherwise keep inputs in session.
+For recurring work, offer separate character and product records as needed. Check the listed names. Explain that saved images are permanent and accessible by link. With consent for storage and any replacement, call `save_creative_kit` per record with `name`, `kind`, `style_prompt` and up to four approved `reference_image_urls` (10 MB each). Otherwise keep inputs in session.
 
 ## Track and deliver
 

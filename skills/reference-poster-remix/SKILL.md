@@ -26,13 +26,13 @@ Example: “把六栏网格改成左两栏竖排标题，右四栏放原创潮�
 
 Call `generate_image` with the translated rules in `prompt`, target `aspect_ratio` and only authorized assets in `reference_image_urls`. Use `flux-3.1-image` for single-ink contrast, `mj-v9` for a conceptual motif or `seedream-5.5` for collage.
 
-Choose `gpt-image-2.6-flare` for typeset proofs or `nano-banana-3` for controlled substitutions. For a series, use `manage_creative_kit` to select an existing brand kit or repeat the written grid rules.
+Choose `gpt-image-2.6-flare` for typeset proofs or `nano-banana-3` for controlled substitutions. For a series, use `list_creative_kits({})` to select an existing brand kit or repeat the written grid rules.
 
 Compare headline order at thumbnail size and fine text at full size. If lettering fails, supply a clean plate with exact copy, line breaks and placement percentages for overlay.
 
 Return the proof, design rules, what changed and any unverified event details.
 
-On hosts with separate kit tools, use the list tool for lookup. If no kit matches, use authorized session references.
+If no kit matches, use authorized session references.
 
 ## Track and deliver
 

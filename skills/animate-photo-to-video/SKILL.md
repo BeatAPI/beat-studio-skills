@@ -7,7 +7,7 @@ description: "Animate a photo, product still or poster into a short motion study
 
 When `plan_visual_brief` accepts this skill’s slug, pass it as `skill`. Otherwise describe the task in `goal`.
 
-Match the user's language. Obtain an authorized direct HTTPS start image or use `manage_creative_kit` to select a product or brand image. For a transition obtain the end image too. Check aspect ratio, object scale, horizon and direction before interpolation.
+Match the user's language. Obtain an authorized direct HTTPS start image or use `list_creative_kits({})` to select a product or brand image. For a transition obtain the end image too. Check aspect ratio, object scale, horizon and direction before interpolation.
 
 Call `plan_visual_brief` with `format: "video"`, `goal`, `duration_seconds` (default 8) and `needs_audio`. Confirm motion, versions and crop. For direction only, return the timed motion specification.
 
@@ -34,7 +34,7 @@ Use `generate_video` with `model`, `prompt`, `duration_seconds` and `first_frame
 
 For the first three routes set `generate_audio` as agreed. Return labeled links, check start, midpoint and finish against fixed landmarks and flag any loop seam or text distortion.
 
-On hosts with separate kit tools, use the list tool for lookup. If no kit matches, use authorized session references.
+If no kit matches, use authorized session references.
 
 ## Track and deliver
 

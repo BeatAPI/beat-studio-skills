@@ -22,7 +22,7 @@ Example: “末班车，女孩在关门前发现车票日期不对。” Record 
 | 03 / 5 s | Profile, eyes down → head turns right | Glass reflection and gaze |
 | 04 / 4 s | Wide, door closes → traveler remains outside | Same platform side, fading brake |
 
-Use `manage_creative_kit` to select the cast. Carry a single character `kit_name` into `generate_image` with `nano-banana-3` and describe the shared look in the `prompt`. For multiple actors use ordered `reference_image_urls` and explicit positions.
+Use `list_creative_kits({})` to select the cast. Carry a single character `kit_name` into `generate_image` with `nano-banana-3` and describe the shared look in the `prompt`. For multiple actors use ordered `reference_image_urls` and explicit positions.
 
 Review each starting frame beside the preceding exit. For continuous motion use an actual last still if available. For a reverse angle rebuild from the recorded state. Never substitute a video URL for a still.
 
@@ -38,7 +38,7 @@ Check cuts for reversed travel, wardrobe drift, prop teleportation and mismatche
 
 Return ordered links, task IDs, in/out states and trim notes. Label unassembled footage as separate takes.
 
-For recurring work, offer a character record per cast member as needed. List names before saving via `manage_creative_kit` or the host’s separate kit tools. Explain that saved images are permanent and anyone with a link can access them, get consent for storage and any replacement, then save each `name`, `kind`, `style_prompt` and up to four approved `reference_image_urls` (10 MB each). Otherwise keep inputs in session.
+For recurring work, offer a character record per cast member as needed. Check the listed names. Explain that saved images are permanent and accessible by link. With consent for storage and any replacement, call `save_creative_kit` per record with `name`, `kind`, `style_prompt` and up to four approved `reference_image_urls` (10 MB each). Otherwise keep inputs in session.
 
 ## Track and deliver
 

@@ -1,6 +1,6 @@
 ---
 name: ugc-presenter-video
-description: "Direct an on-camera product explanation with a fictional or authorized presenter, phone framing and native dialogue (真人感 UGC 口播种草广告)."
+description: "Direct a natural on-camera product demonstration with an authorized or fictional presenter and native dialogue (真人口播种草)."
 ---
 
 # UGC Presenter Video · 真人感 UGC 口播种草广告
@@ -13,7 +13,7 @@ Call `plan_visual_brief` with `goal`, `format: "both"`, `duration_seconds: 8`, `
 
 ## Stage one believable action
 
-Use `manage_creative_kit` to select an authorized character and product. Use one character `kit_name` plus the product in `reference_image_urls` or pass the two direct image references with explicit roles.
+Use `list_creative_kits({})` to select an authorized character and product. Use one character `kit_name` plus the product in `reference_image_urls` or pass the two direct image references with explicit roles.
 
 Call `generate_image` with `nano-banana-3`, `aspect_ratio: "9:16"` and a `prompt` placing the phone just above eye height, window to one side, hand below the mouth and label upright. Check grip, scale, gaze and unmirrored text before motion.
 
@@ -34,7 +34,7 @@ Use `gemini-omni-1.2-flash` for a 4–15 s spoken take and omit `generate_audio`
 
 Return the script and clip links. Compare mouth onset, last syllable, finger count and label orientation. Flag audio that needs playback verification.
 
-For recurring work, offer separate character and product records as needed. List names before saving via `manage_creative_kit` or the host’s separate kit tools. Explain that saved images are permanent and anyone with a link can access them, get consent for storage and any replacement, then save each `name`, `kind`, `style_prompt` and up to four approved `reference_image_urls` (10 MB each). Otherwise keep inputs in session.
+For recurring work, offer separate character and product records as needed. Check the listed names. Explain that saved images are permanent and accessible by link. With consent for storage and any replacement, call `save_creative_kit` per record with `name`, `kind`, `style_prompt` and up to four approved `reference_image_urls` (10 MB each). Otherwise keep inputs in session.
 
 ## Track and deliver
 
