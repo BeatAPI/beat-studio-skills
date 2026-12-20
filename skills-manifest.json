@@ -1,0 +1,104 @@
+{
+  "skills": [
+    {
+      "slug": "beat-studio-setup",
+      "title": "Beat Studio Setup",
+      "summary": "Check connectivity and choose a first image or clip in one turn.",
+      "recommended_models": [
+        "muse-image-2",
+        "nano-banana-3",
+        "muse-video-2",
+        "seedance-2.6"
+      ],
+      "when_to_use": "A new user wants to check access or choose a first project."
+    },
+    {
+      "slug": "cinematic-4d-storyboard",
+      "title": "Cinematic 4D Storyboard Director",
+      "summary": "Map a reveal to camera positions, beats, sound and a starting frame.",
+      "recommended_models": [
+        "seedance-2.6",
+        "seedance-2.6-flash",
+        "muse-video-2",
+        "veo-3.1",
+        "kling-v4.5-preview",
+        "nano-banana-3"
+      ],
+      "when_to_use": "A script or reference needs timed camera direction and continuity."
+    },
+    {
+      "slug": "ai-anime-manju",
+      "title": "AI Anime & Manju Studio",
+      "summary": "Carry a character turnaround and drawing style into an animated scene.",
+      "recommended_models": [
+        "muse-image-2",
+        "nano-banana-3",
+        "seedance-2.6",
+        "muse-video-2",
+        "happywan"
+      ],
+      "when_to_use": "A comic or anime episode needs consistent characters across shots."
+    },
+    {
+      "slug": "ai-short-drama",
+      "title": "Live-Action AI Short Drama",
+      "summary": "Stage dialogue, reverse angles and restrained performances with a reusable cast.",
+      "recommended_models": [
+        "seedance-2.6",
+        "muse-video-2",
+        "kling-v4.5-preview",
+        "veo-3.1",
+        "nano-banana-3"
+      ],
+      "when_to_use": "A live-action scene needs matching actors, dialogue and eyelines."
+    },
+    {
+      "slug": "ecommerce-poster",
+      "title": "E-Commerce Hero Poster",
+      "summary": "Show one product benefit with placement-specific crops and type zones.",
+      "recommended_models": [
+        "nano-banana-3",
+        "seedream-5.5",
+        "gpt-image-2.6-flare",
+        "flux-3.1-image"
+      ],
+      "when_to_use": "A storefront or social placement needs a new product composition."
+    },
+    {
+      "slug": "viral-cover-design",
+      "title": "High-CTR Video & Social Cover",
+      "summary": "Build a thumbnail around a single visual question and test it at small sizes.",
+      "recommended_models": [
+        "nano-banana-3",
+        "flux-3.1-image",
+        "muse-image-2",
+        "seedream-5.5"
+      ],
+      "when_to_use": "A video or post needs a cover that survives feed cropping."
+    },
+    {
+      "slug": "product-retouch-studio",
+      "title": "Commercial Product Retouch & Scene Swap",
+      "summary": "Relight glass, metal and matte finishes while preserving real product details.",
+      "recommended_models": [
+        "nano-banana-3",
+        "seedream-5.5",
+        "flux-3.1-image",
+        "gpt-image-2.6-flare"
+      ],
+      "when_to_use": "An existing photo needs cleanup, a background swap or matched angles."
+    },
+    {
+      "slug": "product-video-ads",
+      "title": "Product & UGC Video Ads",
+      "summary": "Develop three opening hooks around a single product demonstration.",
+      "recommended_models": [
+        "muse-video-2",
+        "seedance-2.6-flash",
+        "pixverse-v7",
+        "nano-banana-3"
+      ],
+      "when_to_use": "One product photo needs multiple short video treatments for comparison."
+    }
+  ]
+}
