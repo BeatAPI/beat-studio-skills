@@ -5,7 +5,7 @@ description: "Check a new Beat Studio connection and guide a first image or clip
 
 # Beat Studio Setup · 快速上手
 
-On the first setup turn call `manage_account({})` once. Report connection status only. If unavailable, guide sign-in through the host. Keep credentials and account history out of the conversation.
+On the first setup turn call `get_account_status({})` once. Report connection status only. If unavailable, guide sign-in through the host. Keep credentials and account history out of the conversation.
 
 ## Choose a direction
 
