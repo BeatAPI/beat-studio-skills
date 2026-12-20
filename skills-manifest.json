@@ -1,22 +1,376 @@
 {
+  "categories": [
+    {
+      "slug": "character-ip",
+      "title": "Characters & IP",
+      "titleZh": "角色资产与 IP 衍生"
+    },
+    {
+      "slug": "ecommerce-commercial",
+      "title": "E-commerce & Commercial Photography",
+      "titleZh": "电商与商业摄影"
+    },
+    {
+      "slug": "brand-social-visual",
+      "title": "Brand, Social & Infographics",
+      "titleZh": "品牌视觉、社媒图文与信息图"
+    },
+    {
+      "slug": "video-ads-growth",
+      "title": "Video Ads & Adaptations",
+      "titleZh": "广告营销与爆款视频复刻"
+    },
+    {
+      "slug": "film-drama-narrative",
+      "title": "Film, Drama & Visual Storytelling",
+      "titleZh": "影视导演、漫剧与长序列叙事"
+    }
+  ],
   "skills": [
     {
       "slug": "beat-studio-setup",
+      "category": "onboarding",
       "title": "Beat Studio Setup",
-      "summary": "Check connectivity and choose a first image or clip in one turn.",
-      "recommended_models": [
+      "titleZh": "快速上手",
+      "mediaType": "both",
+      "recommendedModels": [
         "muse-image-2",
         "nano-banana-3",
         "muse-video-2",
         "seedance-2.6"
       ],
-      "when_to_use": "A new user wants to check access or choose a first project."
+      "usesCreativeKit": false,
+      "summary": "Check connectivity and route a first project across five studios.",
+      "workflowSteps": [
+        "Check access once and report only connection status.",
+        "Match the subject and output to one of twenty creative workflows.",
+        "Confirm the brief and count, then carry task IDs into the selected workflow."
+      ]
+    },
+    {
+      "slug": "character-turnaround-sheet",
+      "category": "character-ip",
+      "title": "Character Turnaround & Expression Sheet",
+      "titleZh": "角色三视图与表情设定表",
+      "mediaType": "image",
+      "recommendedModels": [
+        "nano-banana-3",
+        "muse-image-2",
+        "seedream-5.5",
+        "gpt-image-2.6-flare"
+      ],
+      "usesCreativeKit": true,
+      "summary": "Create consistent orthographic views, six expressions and a reusable character kit.",
+      "workflowSteps": [
+        "Separate fixed anatomy and wardrobe from performance.",
+        "Align front, profile and back on one baseline. Add an optional three-quarter view.",
+        "Use the approved face to draw six expressions at identical scale.",
+        "Check asymmetric marks and save the approved character with consent."
+      ]
+    },
+    {
+      "slug": "ip-merch-and-stickers",
+      "category": "character-ip",
+      "title": "IP Merch & Animated Stickers",
+      "titleZh": "IP 潮玩盲盒与动态表情包",
+      "mediaType": "both",
+      "recommendedModels": [
+        "gpt-image-2.6-flare",
+        "nano-banana-3",
+        "muse-image-2",
+        "seedream-5.5",
+        "seedance-2.6-flash"
+      ],
+      "usesCreativeKit": true,
+      "summary": "Translate a mascot into collectible figures, physical goods or looping reactions.",
+      "workflowSteps": [
+        "Choose a character or brand reference and freeze its silhouette.",
+        "Adapt the same identifiers to the selected material and scale.",
+        "Render a prototype before the set and animate only requested reactions.",
+        "Review contact points, tiny shapes and loop seams."
+      ]
+    },
+    {
+      "slug": "photo-style-restyler",
+      "category": "character-ip",
+      "title": "Photo Restyler & Realism Finisher",
+      "titleZh": "照片跨画风转绘与去 AI 味精修",
+      "mediaType": "image",
+      "recommendedModels": [
+        "nano-banana-3",
+        "seedream-5.5",
+        "flux-3.1-image",
+        "mj-v9"
+      ],
+      "usesCreativeKit": true,
+      "summary": "Restyle a portrait or pet series, or repair artificial texture and lighting.",
+      "workflowSteps": [
+        "Identify face, pose and markings that must survive.",
+        "Choose a drawing medium or a specific realism repair.",
+        "Review a pilot against the original before applying the look to the series."
+      ]
+    },
+    {
+      "slug": "ecommerce-poster",
+      "category": "ecommerce-commercial",
+      "title": "E-Commerce Hero Poster",
+      "titleZh": "电商海报",
+      "mediaType": "image",
+      "recommendedModels": [
+        "nano-banana-3",
+        "seedream-5.5",
+        "gpt-image-2.6-flare",
+        "flux-3.1-image"
+      ],
+      "usesCreativeKit": true,
+      "summary": "Show one product benefit with placement-specific crops and type zones.",
+      "workflowSteps": [
+        "Select one visible product benefit and placement.",
+        "Reserve a quiet text area and choose live or rendered lettering.",
+        "Check every glyph, label and platform crop against the source."
+      ]
+    },
+    {
+      "slug": "product-retouch-studio",
+      "category": "ecommerce-commercial",
+      "title": "Commercial Product Retouch & Scene Swap",
+      "titleZh": "产品精修与换景",
+      "mediaType": "image",
+      "recommendedModels": [
+        "nano-banana-3",
+        "seedream-5.5",
+        "flux-3.1-image",
+        "gpt-image-2.6-flare"
+      ],
+      "usesCreativeKit": false,
+      "summary": "Relight glass, metal and matte finishes while preserving real product details.",
+      "workflowSteps": [
+        "Separate protected product details from requested changes.",
+        "Match reflections and contact shadows to glass, metal or matte surfaces.",
+        "Compare the result to the real item at full size."
+      ]
+    },
+    {
+      "slug": "ecommerce-listing-suite",
+      "category": "ecommerce-commercial",
+      "title": "E-Commerce Photoshoot & Listing Suite",
+      "titleZh": "电商成套棚拍与上架图组",
+      "mediaType": "image",
+      "recommendedModels": [
+        "nano-banana-3",
+        "gpt-image-2.6-flare",
+        "seedream-5.5",
+        "flux-3.1-image"
+      ],
+      "usesCreativeKit": true,
+      "summary": "Build a coherent listing gallery from verified product photos and specifications.",
+      "workflowSteps": [
+        "Inventory the SKU, real angles, contents and supplied measurements.",
+        "Approve a white-background master and product kit.",
+        "Render only supported views, evidence panels, lifestyle scenes and detail modules.",
+        "Audit labels, units and scale across the gallery."
+      ]
+    },
+    {
+      "slug": "model-tryon-and-lookbook",
+      "category": "ecommerce-commercial",
+      "title": "Virtual Try-On & Studio Lookbook",
+      "titleZh": "虚拟模特试穿与影棚打光写真",
+      "mediaType": "image",
+      "recommendedModels": [
+        "nano-banana-3",
+        "seedream-5.5",
+        "flux-3.1-image",
+        "muse-image-2"
+      ],
+      "usesCreativeKit": true,
+      "summary": "Fit a photographed garment to a consistent virtual model and direct a studio series.",
+      "workflowSteps": [
+        "Map garment construction and select an authorized or fictional model.",
+        "Assign separate product and character references to one fitting frame.",
+        "Approve drape, then vary poses under a fixed light setup.",
+        "Check seams, fit cues, accessories and identity across frames."
+      ]
+    },
+    {
+      "slug": "viral-cover-design",
+      "category": "brand-social-visual",
+      "title": "High-CTR Video & Social Cover",
+      "titleZh": "爆款封面",
+      "mediaType": "image",
+      "recommendedModels": [
+        "nano-banana-3",
+        "flux-3.1-image",
+        "muse-image-2",
+        "seedream-5.5"
+      ],
+      "usesCreativeKit": false,
+      "summary": "Build a thumbnail around a single visual question and test it at small sizes.",
+      "workflowSteps": [
+        "Find the moment just before the real payoff.",
+        "Compose one subject and one clue inside the destination crop.",
+        "Check legibility at thumbnail size and change one variable per comparison."
+      ]
+    },
+    {
+      "slug": "brand-visual-kit",
+      "category": "brand-social-visual",
+      "title": "Brand Visual Kit & Mockups",
+      "titleZh": "品牌视觉套件与样机系统",
+      "mediaType": "image",
+      "recommendedModels": [
+        "gpt-image-2.6-flare",
+        "flux-3.1-image",
+        "nano-banana-3",
+        "muse-image-2"
+      ],
+      "usesCreativeKit": true,
+      "summary": "Turn a brand brief into a mark, palette, type hierarchy and reusable applications.",
+      "workflowSteps": [
+        "Define the smallest surface and explore distinct monochrome marks.",
+        "Choose color roles, spacing and typography with an approved master.",
+        "Save a brand kit with permission and test it on flat and curved surfaces.",
+        "Return the visual rules and mockups with production checks."
+      ]
+    },
+    {
+      "slug": "social-carousel-and-infographic",
+      "category": "brand-social-visual",
+      "title": "Social Carousel & Infographic",
+      "titleZh": "社媒轮播图文与高密度信息图",
+      "mediaType": "image",
+      "recommendedModels": [
+        "gpt-image-2.6-flare",
+        "nano-banana-3",
+        "seedream-5.5",
+        "qwen-image-2.1"
+      ],
+      "usesCreativeKit": true,
+      "summary": "Turn source material into a fact-checked infographic or a four-to-nine-card carousel.",
+      "workflowSteps": [
+        "Map each claim to a source, unit and time range.",
+        "Choose one visual relationship or a four-to-nine-page reading sequence.",
+        "Approve a dense sample and reuse its grid across the series.",
+        "Proofread text, values, order and source notes."
+      ]
+    },
+    {
+      "slug": "reference-poster-remix",
+      "category": "brand-social-visual",
+      "title": "Reference Poster Remix",
+      "titleZh": "参考海报视觉系统与艺术排版复刻",
+      "mediaType": "image",
+      "recommendedModels": [
+        "gpt-image-2.6-flare",
+        "flux-3.1-image",
+        "nano-banana-3",
+        "mj-v9",
+        "seedream-5.5"
+      ],
+      "usesCreativeKit": true,
+      "summary": "Extract a reference grid, ink treatment and type rhythm for an original poster.",
+      "workflowSteps": [
+        "Measure layout, negative space, color roles and type scale.",
+        "Translate the visual rules to a new motif and supplied copy.",
+        "Generate a proof and compare hierarchy at two scales.",
+        "Check exact text and remove unintended source elements."
+      ]
+    },
+    {
+      "slug": "product-video-ads",
+      "category": "video-ads-growth",
+      "title": "Three-Hook Product Video Ads",
+      "titleZh": "产品短视频广告",
+      "mediaType": "video",
+      "recommendedModels": [
+        "muse-video-2",
+        "seedance-2.6-flash",
+        "pixverse-v7",
+        "nano-banana-3"
+      ],
+      "usesCreativeKit": true,
+      "summary": "Develop three opening hooks around a single product demonstration.",
+      "workflowSteps": [
+        "Write three distinct openings from one product image.",
+        "Align all hooks on the same pose at three seconds.",
+        "Generate approved stills and animate the shared demonstration.",
+        "Compare labeled variants without assuming a winner."
+      ]
+    },
+    {
+      "slug": "adapt-reference-ad",
+      "category": "video-ads-growth",
+      "title": "Adapt a Reference Ad",
+      "titleZh": "参考广告拆解与品牌复刻",
+      "mediaType": "video",
+      "recommendedModels": [
+        "seedance-2.6",
+        "muse-video-2",
+        "veo-3.1",
+        "nano-banana-3",
+        "gpt-image-2.6-flare"
+      ],
+      "usesCreativeKit": true,
+      "summary": "Map a reference ad to timed beats and rebuild its structure with new brand assets.",
+      "workflowSteps": [
+        "Separate observed timestamps from inferred timing.",
+        "Map each hook, reveal and proof to a supported product fact.",
+        "Create original opening frames using product and brand assets.",
+        "Animate approved beats and compare timing, brand identity and claims."
+      ]
+    },
+    {
+      "slug": "ugc-presenter-video",
+      "category": "video-ads-growth",
+      "title": "UGC Presenter Video",
+      "titleZh": "真人感 UGC 口播种草广告",
+      "mediaType": "video",
+      "recommendedModels": [
+        "gemini-omni-1.2-flash",
+        "muse-video-2",
+        "seedance-2.6",
+        "happywan",
+        "nano-banana-3"
+      ],
+      "usesCreativeKit": true,
+      "summary": "Direct a natural phone-camera presenter with timed speech and a visible product demonstration.",
+      "workflowSteps": [
+        "Confirm the speaker, actual feature, language and approved lines.",
+        "Stage a hand-held product in one consistent presenter frame.",
+        "Time speech, one demonstration and a quiet reaction.",
+        "Review lip onset, eye contact, grip and label orientation."
+      ]
+    },
+    {
+      "slug": "animate-photo-to-video",
+      "category": "video-ads-growth",
+      "title": "Animate a Photo & Match Endpoints",
+      "titleZh": "静图活化、首尾帧运镜与广告变体",
+      "mediaType": "video",
+      "recommendedModels": [
+        "seedance-2.6-flash",
+        "kling-v4.5-preview",
+        "veo-3.1",
+        "muse-video-2",
+        "minimax-h3",
+        "pixverse-v7"
+      ],
+      "usesCreativeKit": true,
+      "summary": "Animate one still or bridge two endpoints with controlled motion variations.",
+      "workflowSteps": [
+        "Check source crop and align any end frame.",
+        "Choose a guided start, fixed start or two-frame route.",
+        "Time one movement, settle and hold.",
+        "Compare landmarks and endpoints across variants."
+      ]
     },
     {
       "slug": "cinematic-4d-storyboard",
+      "category": "film-drama-narrative",
       "title": "Cinematic 4D Storyboard Director",
-      "summary": "Map a reveal to camera positions, beats, sound and a starting frame.",
-      "recommended_models": [
+      "titleZh": "四维电影分镜",
+      "mediaType": "video",
+      "recommendedModels": [
         "seedance-2.6",
         "seedance-2.6-flash",
         "muse-video-2",
@@ -24,81 +378,103 @@
         "kling-v4.5-preview",
         "nano-banana-3"
       ],
-      "when_to_use": "A script or reference needs timed camera direction and continuity."
+      "usesCreativeKit": true,
+      "summary": "Map a reveal to camera positions, beats, sound and a starting frame.",
+      "workflowSteps": [
+        "Time the reveal and assign a job to each reference.",
+        "Specify depth, height, lateral position and focal length for every beat.",
+        "Render the opening and animate with timed sound cues.",
+        "Review final hold and screen direction."
+      ]
     },
     {
       "slug": "ai-anime-manju",
+      "category": "film-drama-narrative",
       "title": "AI Anime & Manju Studio",
-      "summary": "Carry a character turnaround and drawing style into an animated scene.",
-      "recommended_models": [
+      "titleZh": "短漫剧",
+      "mediaType": "video",
+      "recommendedModels": [
         "muse-image-2",
         "nano-banana-3",
         "seedance-2.6",
         "muse-video-2",
         "happywan"
       ],
-      "when_to_use": "A comic or anime episode needs consistent characters across shots."
+      "usesCreativeKit": true,
+      "summary": "Carry a character turnaround and drawing style into an animated scene.",
+      "workflowSteps": [
+        "Identify the decision that changes the scene.",
+        "Reuse a character sheet and separate permanent traits from expressions.",
+        "Stage a single illustration per shot with space for dialogue.",
+        "Animate the selected beats and verify silhouettes and speakers."
+      ]
     },
     {
       "slug": "ai-short-drama",
+      "category": "film-drama-narrative",
       "title": "Live-Action AI Short Drama",
-      "summary": "Stage dialogue, reverse angles and restrained performances with a reusable cast.",
-      "recommended_models": [
+      "titleZh": "真人短剧",
+      "mediaType": "video",
+      "recommendedModels": [
         "seedance-2.6",
         "muse-video-2",
         "kling-v4.5-preview",
         "veo-3.1",
         "nano-banana-3"
       ],
-      "when_to_use": "A live-action scene needs matching actors, dialogue and eyelines."
+      "usesCreativeKit": true,
+      "summary": "Stage dialogue, reverse angles and restrained performances with a reusable cast.",
+      "workflowSteps": [
+        "Map the actors, key light, prop positions and eyelines.",
+        "Use authorized cast references for matching reverse angles.",
+        "Record dialogue timing, breath and listening beats in the motion prompts.",
+        "Compare mouth movements, light and gaze across cuts."
+      ]
     },
     {
-      "slug": "ecommerce-poster",
-      "title": "E-Commerce Hero Poster",
-      "summary": "Show one product benefit with placement-specific crops and type zones.",
-      "recommended_models": [
-        "nano-banana-3",
-        "seedream-5.5",
-        "gpt-image-2.6-flare",
-        "flux-3.1-image"
-      ],
-      "when_to_use": "A storefront or social placement needs a new product composition."
-    },
-    {
-      "slug": "viral-cover-design",
-      "title": "High-CTR Video & Social Cover",
-      "summary": "Build a thumbnail around a single visual question and test it at small sizes.",
-      "recommended_models": [
-        "nano-banana-3",
-        "flux-3.1-image",
-        "muse-image-2",
-        "seedream-5.5"
-      ],
-      "when_to_use": "A video or post needs a cover that survives feed cropping."
-    },
-    {
-      "slug": "product-retouch-studio",
-      "title": "Commercial Product Retouch & Scene Swap",
-      "summary": "Relight glass, metal and matte finishes while preserving real product details.",
-      "recommended_models": [
-        "nano-banana-3",
-        "seedream-5.5",
-        "flux-3.1-image",
-        "gpt-image-2.6-flare"
-      ],
-      "when_to_use": "An existing photo needs cleanup, a background swap or matched angles."
-    },
-    {
-      "slug": "product-video-ads",
-      "title": "Product & UGC Video Ads",
-      "summary": "Develop three opening hooks around a single product demonstration.",
-      "recommended_models": [
+      "slug": "multi-shot-short-film",
+      "category": "film-drama-narrative",
+      "title": "Multi-Shot Short Film Director",
+      "titleZh": "多镜头电影短片与视觉预演总控",
+      "mediaType": "video",
+      "recommendedModels": [
+        "seedance-2.6",
         "muse-video-2",
-        "seedance-2.6-flash",
-        "pixverse-v7",
+        "kling-v4.5-preview",
+        "veo-3.1",
+        "wan-3.0-prime",
+        "minimax-h3-max",
         "nano-banana-3"
       ],
-      "when_to_use": "One product photo needs multiple short video treatments for comparison."
+      "usesCreativeKit": true,
+      "summary": "Direct four to eight connected shots with continuity records and selective retakes.",
+      "workflowSteps": [
+        "Set genre, visual rules and total edit duration.",
+        "Plan four to eight shots with entry and exit states.",
+        "Approve key frames before animating connected takes.",
+        "Audit adjacent cuts and repair only affected shots."
+      ]
+    },
+    {
+      "slug": "comic-and-manga-pages",
+      "category": "film-drama-narrative",
+      "title": "Comics, Webtoons & Manga Pages",
+      "titleZh": "知识漫画、条漫与连载漫画页",
+      "mediaType": "image",
+      "recommendedModels": [
+        "gpt-image-2.6-flare",
+        "nano-banana-3",
+        "seedream-5.5",
+        "muse-image-2"
+      ],
+      "usesCreativeKit": true,
+      "summary": "Plan and draw readable static panels with consistent characters and verified captions.",
+      "workflowSteps": [
+        "Choose reading order, format and page turns.",
+        "Assign an action, speaker and evidence to each panel.",
+        "Create one pilot page with room for lettering.",
+        "Audit dialogue flow, continuity and factual captions."
+      ]
     }
   ]
 }

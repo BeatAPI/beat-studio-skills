@@ -5,6 +5,8 @@ description: "Design a high-contrast thumbnail or social cover (爆款封面、�
 
 # High-CTR Video & Social Cover · 爆款封面
 
+When `plan_visual_brief` accepts this skill’s slug, pass it as `skill`. Otherwise describe the task in `goal`.
+
 Match the user's language. Read the title and identify the payoff viewers actually see. Pick a moment one beat before it. For “Can a desk fit in this bag?” show a folded leg entering the open bag. The cover can say “装得下？” while the title supplies context. Never imply a result absent from the content or promise a click rate.
 
 ## Design at thumbnail size
@@ -20,6 +22,9 @@ Match the user's language. Read the title and identify the payoff viewers actual
 | Douyin / Reels | 9:16 | Protect the central square for preview crops, avoid right controls and bottom caption area |
 
 ## Render and compare
+
+For a series, hold the headline position and margin constant while the focal image changes.
+Keep key text away from the crop edges in every variant.
 
 1. Call `plan_visual_brief` with `format: "image"` and `goal` covering the payoff, moment, ratio and copy. Present a one-line composition. For concepts only or missing tools, return the layout and prompt. Confirm direction and count before rendering.
 2. Call `generate_image` with the chosen `aspect_ratio`, `prompt` and authorized stills as `reference_image_urls` when available. Use `nano-banana-3` for a supplied frame, `flux-3.1-image` for graphic silhouettes, `muse-image-2` for an original scene or `seedream-5.5` for a stylized portrait. Keep identity and product details intact.

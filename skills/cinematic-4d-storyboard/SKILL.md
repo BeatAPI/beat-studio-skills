@@ -3,7 +3,9 @@ name: cinematic-4d-storyboard
 description: "Direct a cinematic sequence from a brief, script or still using Z/Y/X/F camera moves, timed shots, first frames and sound. Use for 四维分镜、电影运镜、首帧转视频 or a continuity pickup."
 ---
 
-# Cinematic 4D Storyboard Director · 四维分镜
+# Cinematic 4D Storyboard Director · 四维电影分镜
+
+When `plan_visual_brief` accepts this skill’s slug, pass it as `skill`. Otherwise describe the task in `goal`.
 
 Reply in the user's language. Identify the one thing viewers discover, the reveal time, runtime, crop and sound intent. Default to an eight-second 16:9 shot. Call `plan_visual_brief` with `goal`, `format: "both"`, `duration_seconds`, `needs_consistency: true` and the requested `needs_audio`. Use `video` for an existing opening frame. Without tools, deliver the board and prompts only.
 
@@ -32,6 +34,8 @@ At 120 BPM two beats take one second. Place the reveal on a beat and clear compe
 
 ## Render approved takes
 
+For recurring wardrobe or props, use `manage_creative_kit` to select an existing kit. Apply `kit_name` to the starting still only.
+
 Confirm the board and number of stills and clips. Check every submission with `check_render_and_gallery({task_id})`, respecting `poll_after_seconds`. Continue only from completed, matching `media[].url` results. Report pending IDs or errors without duplicating work.
 
 1. Call `generate_image` with `nano-banana-3`, agreed `aspect_ratio`, references and a `prompt` describing only the starting instant. Check the reveal is hidden and the camera has room to move. Reuse an approved first frame if supplied.
@@ -41,3 +45,5 @@ Confirm the board and number of stills and clips. Check every submission with `c
    - `kling-v4.5-preview` for a start and optional end frame, 4–45 s. Pass only the end in `reference_image_urls` alongside the start.
    - `veo-3.1` for 8 s, 16:9 or 9:16. Use a frame alone and omit `generate_audio`. For the other routes set it to the agreed boolean.
 3. Return the board, clips and IDs. Inspect the opening, reveal and final hold when accessible. Flag unverified audio or imagery. For an extension, obtain the last clear still, match velocity and ambience and plan a new take from it. Label the join for editing.
+
+On hosts with separate kit tools, use the list tool for lookup. If no kit matches, use authorized session references.
